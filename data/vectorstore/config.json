@@ -1,0 +1,7 @@
+{
+  "model_name": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "total_vectors": 26567,
+  "index_type": "IndexFlatIP",
+  "created_at": "2025-09-17 18:18:09"
+}
